@@ -1,0 +1,33 @@
+{
+  "name": "bizmanager-v3",
+  "version": "1.0.0",
+  "description": "Modern business management panel with Excel transformation engine.",
+  "main": "server.js",
+ 
+  "scripts": {
+  "start": "node server.js",
+  "dev": "nodemon server.js"
+ },
+  
+ "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yqvuz35/BizManager-v3.git"
+  },
+  "keywords": [],
+  "author": "Yavuz",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yqvuz35/BizManager-v3/issues"
+  },
+  "homepage": "https://github.com/yqvuz35/BizManager-v3#readme",
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "express": "^4.22.2",
+    "multer": "^2.2.0",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
